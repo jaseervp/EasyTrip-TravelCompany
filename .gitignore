@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js
+frontend/.next/
+
+# Build
+dist/
+build/
+
+# Environment files
+backend/.env
+frontend/.env
+
+# Ignore all .env files
+**/.env
+**/.env.*
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
